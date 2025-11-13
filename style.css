@@ -1,0 +1,67 @@
+body {
+    font-family: 'Cormorant Garamond', serif;
+    background-color: #f9f8f6;
+}
+
+h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 3rem;
+    text-align: center;
+    margin-top: 50px;
+    color: #3f3a38;
+}
+
+p {
+    font-size: 1.1rem;
+    color: #6c6c6c;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    transition: all 0.2s ease;
+    background-color: #fffdfa;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.btn-outline-secondary {
+    border-radius: 10px;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+}
+
+.btn-outline-secondary:hover {
+    background-color: #c6bfa8;
+    color: white;
+}
+
+#cart {
+    background-color: #fffaf3;
+    border-radius: 15px;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+#cart h4 {
+    font-family: 'Dancing Script', cursive;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.cart-item button {
+    font-size: 0.8rem;
+    border: none;
+    background: none;
+    color: #a55;
+    cursor: pointer;
+}
